@@ -4,8 +4,8 @@
 
 On first launch the app requests:
 
-1. **Call Screening role** — required to intercept calls
-2. **Contacts permission** — to sync the address book
+1.  **Call Screening role** — required to intercept calls
+2.  **Contacts permission** — to sync the address book
 
 Once granted, the app runs in the background without user intervention.
 
@@ -13,9 +13,9 @@ Once granted, the app runs in the background without user intervention.
 
 ### Add manual exception
 
-1. Enter a name or identifier (e.g. "BGR", "Banco Pichincha")
-2. Enter the local phone number (e.g. `0998887777` or `023965006`)
-3. Tap "Permitir Llamadas" (Allow Calls)
+1.  Enter a name or identifier (e.g. "BGR", "Banco Pichincha")
+2.  Enter the local phone number (e.g. `0998887777` or `023965006`)
+3.  Tap "Permitir Llamadas" (Allow Calls)
 
 ### Whitelist
 

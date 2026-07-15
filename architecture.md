@@ -6,16 +6,14 @@ Nullify uses Android's `CallScreeningService` to intercept incoming calls. Each
 call is evaluated against a local whitelist stored in Room. If the number is not
 authorized, the call is silently rejected.
 
-```
-Incoming call
-      │
-      ▼
-NullifyScreeningService
-      │
-      ├── Emergency? ──> Allow
-      ├── In whitelist? ──> Allow
-      └── Not authorized ──> Block
-```
+    Incoming call
+          │
+          ▼
+    NullifyScreeningService
+          │
+          ├── Emergency? ──> Allow
+          ├── In whitelist? ──> Allow
+          └── Not authorized ──> Block
 
 ## Modules
 
@@ -31,11 +29,11 @@ NullifyScreeningService
 
 ### androidApp (Android entry)
 
-- `MainActivity` — entry point, requests CallScreening role
-- `NullifyScreeningService` — call screening service
-- `ContactSyncWorker` — periodic contact sync
-- `NullifyApp` — Application + WorkManager config
-- `MockConnectionService` — testing utility
+*   `MainActivity` — entry point, requests CallScreening role
+*   `NullifyScreeningService` — call screening service
+*   `ContactSyncWorker` — periodic contact sync
+*   `NullifyApp` — Application + WorkManager config
+*   `MockConnectionService` — testing utility
 
 ## Platform support
 

@@ -2,10 +2,10 @@
 
 ## Requirements
 
-- **JDK**: 21 (OpenJDK 21.0.11)
-- **Android SDK**: API 36 (`platforms;android-35` + `platforms;android-36`)
-- **Gradle**: 9.1.0 (wrapper included)
-- **Xcode**: 16+ (iOS targets only)
+*   **JDK**: 21 (OpenJDK 21.0.11)
+*   **Android SDK**: API 36 (`platforms;android-35` + `platforms;android-36`)
+*   **Gradle**: 9.1.0 (wrapper included)
+*   **Xcode**: 16+ (iOS targets only)
 
 ## Environment
 
